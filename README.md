@@ -1,2 +1,2 @@
 # NEXORA
-NEXORA - Personal Intelligence Android App
+NEXORA - Personal Intelligence Android App 
